@@ -2,10 +2,14 @@
 **CHATBOTS E ASSISTENTES INTELIGENTES**
 
 Vídeos:
-[ Ferramentas de IA para Otimização de Tempo - Guia Rápido ](https://www.youtube.com/watch?v=hn4CTzdX2D4)
+https://www.youtube.com/watch?v=hn4CTzdX2D4
+
 www.youtube.com/watch?v=qg0YGdhlkC0
+
 https://www.youtube.com/watch?v=9B2SPXQNtcg
+
 https://www.youtube.com/watch?v=pwTMJkqg40k
+
 https://www.youtube.com/watch?v=b9wFz3YC2fU
 
 ChatGPT (OpenAI) – Chat inteligente que ajuda a escrever textos, resolver dúvidas e otimizar o tempo.
